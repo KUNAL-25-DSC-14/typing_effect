@@ -6,7 +6,7 @@ This project displays different career titles with a typing animation, similar t
 ---
 
 ## 🚀 Live Preview
-(You can add GitHub Pages link here later)
+ https://kunal-25-dsc-14.github.io/typing_effect/
 
 ---
 
